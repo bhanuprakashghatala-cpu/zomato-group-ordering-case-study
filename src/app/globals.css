@@ -150,3 +150,88 @@ main{background:transparent}
   .section.cream{background:linear-gradient(180deg,#fcfbf7,#f7f7f1)}
   .section.pale{background:linear-gradient(145deg,#eef3e9,#e8f0e6)}
 }
+
+
+/* Zomato identity refresh: iconic Zomato red, warm white and ink */
+:root{
+  --ink:#1c1c1c;--muted:#696969;--paper:#fff8f6;--cream:#fffdfb;
+  --green:#e23744;--deep:#171717;--line:#f0dedb;
+}
+html,body{background:#fff8f6;color:#1c1c1c}
+body{
+ background:
+  radial-gradient(ellipse at 8% 5%,rgba(226,55,68,.075),transparent 28rem),
+  radial-gradient(ellipse at 95% 35%,rgba(255,194,180,.18),transparent 32rem),
+  #fff8f6;
+}
+.topbar{background:rgba(255,253,251,.92);border-bottom:1px solid #f1dfdc}
+.brand b{color:#1c1c1c}.brand em{color:#e23744}
+.z-dot{background:#e23744;color:#fff;border-radius:7px;font-style:normal;box-shadow:0 5px 14px rgba(226,55,68,.2)}
+.topbar nav button.selected,.topbar nav button:hover{background:#fde8e8;color:#c92332}
+.author-pill span{background:#e23744;color:#fff}
+.hero{
+ background:
+  radial-gradient(ellipse at 78% 25%,rgba(255,194,184,.52),transparent 34%),
+  radial-gradient(ellipse at 8% 88%,rgba(226,55,68,.09),transparent 30%),
+  linear-gradient(120deg,#fffdfb 0%,#fff5f2 52%,#ffebe7 100%);
+}
+.hero:before{background-image:linear-gradient(rgba(150,40,48,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(150,40,48,.055) 1px,transparent 1px)}
+.eyebrow{color:#a34b50}
+.live-dot{background:#e23744;box-shadow:0 0 0 4px #fbe0df}
+.hero-kicker{color:#e23744}
+.hero h1{color:#1c1c1c}
+.hero h1 span,.section-head h2 span,.model-intro h3 span,.footer h2 span{color:#e23744}
+.hero-sub{color:#4b4140}.hero-desc{color:#706565}
+.primary-btn{background:#e23744;box-shadow:0 12px 24px rgba(226,55,68,.22);border-radius:9px}
+.primary-btn:hover{background:#c92332;box-shadow:0 15px 28px rgba(226,55,68,.28)}
+.text-link span,.hero-meta b{color:#e23744}
+.hero-stats{border-color:#f0d9d6}.metric{border-color:#f0dfdc}.metric strong{color:#e23744}
+.visual-glow{background:radial-gradient(circle,#ffd4ce 0,#ffe9e4 52%,transparent 72%)}
+.phone{box-shadow:0 34px 85px rgba(70,25,28,.2),0 8px 24px rgba(70,25,28,.08)}
+.phone .z-dot{background:#e23744;color:white}
+.phone-brand i{color:#c92332;background:#fde8e8}
+.avatars span:first-child,.avatar{background:#e23744}
+.total{background:#fff4f2}
+.progress{background:#f3dedb}.progress i{background:#e23744}
+.ready{background:#e23744}
+.float-label{border-color:#f4d8d5;box-shadow:0 12px 30px rgba(100,36,40,.12)}
+.label-one:first-letter,.label-two span{color:#e23744}
+.section:not(.dark):after{background:radial-gradient(ellipse at 94% 8%,rgba(226,55,68,.07),transparent 26rem)}
+.section.cream{background:linear-gradient(180deg,#fffdfb 0%,#fff8f6 100%)}
+.section.pale{background:radial-gradient(ellipse at 8% 15%,rgba(255,255,255,.9),transparent 32rem),linear-gradient(135deg,#fff1ed 0%,#fff7f4 55%,#fff0ed 100%)}
+.section.dark{
+ background:
+  radial-gradient(ellipse at 85% 0%,rgba(226,55,68,.22),transparent 34rem),
+  radial-gradient(ellipse at 4% 100%,rgba(130,34,42,.16),transparent 30rem),
+  linear-gradient(145deg,#171717 0%,#21191a 52%,#171717 100%);
+}
+.section.dark:before{background-image:linear-gradient(rgba(255,225,222,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(255,225,222,.09) 1px,transparent 1px)}
+.persona-card,.chaos-panel,.journey,.channel-panel{border-color:rgba(226,55,68,.13)}
+.competitor{background:linear-gradient(145deg,#272020,#191718);border-color:rgba(226,55,68,.25)}
+.pivot{background:linear-gradient(110deg,#63252a,#351b1e);border-color:rgba(255,130,133,.25)}
+.diagnosis-callout{background:linear-gradient(110deg,#fff0ed,#fff8f5);border:1px solid rgba(226,55,68,.14)}
+.journey.new{background:linear-gradient(145deg,#fff0ed,#ffe8e4);border-color:#f4cfca}
+.market-context{border-color:#f1ddda}
+.market-context>div{border-color:#f2e2df}
+.market-context b,.channel-stats b{color:#e23744}
+.channel-panel{border-color:#f1ddda}
+.channel-stats>div{background:#fff0ed}
+.edge-grid article,.metric-definitions article{border-color:#f1ddda}
+.edge-heading h3 span,.metric-definitions b{color:#e23744}
+.rice-note{background:#fff0ed}.rice-note>span{color:#c92332}
+.plan-thresholds{background:#fff0ed;border-color:#f1d7d3}
+.operating-panel{
+ background:radial-gradient(ellipse at 95% 0%,rgba(226,55,68,.2),transparent 24rem),linear-gradient(135deg,#292020,#171717);
+ border-color:rgba(255,130,133,.18);
+}
+.operating-grid article{background:#352527;border-color:#593238}
+.guardrails>div{background:#211b1c;border-color:#593238}
+.model-card,.aov-card,.viral-card{border-color:#f0dfdc}
+.footer{background:radial-gradient(ellipse at 80% 0%,rgba(226,55,68,.23),transparent 28rem),linear-gradient(145deg,#171717,#24191b)}
+.signature>div{text-shadow:0 10px 40px rgba(226,55,68,.2)}
+.tag.green,.tag{border-color:#f0d5d2}
+@media(max-width:700px){
+ .hero{background:radial-gradient(ellipse at 80% 15%,rgba(255,194,184,.42),transparent 25rem),linear-gradient(145deg,#fffdfb,#fff0ed)}
+ .section.cream{background:linear-gradient(180deg,#fffdfb,#fff8f6)}
+ .section.pale{background:linear-gradient(145deg,#fff1ed,#fff7f4)}
+}
